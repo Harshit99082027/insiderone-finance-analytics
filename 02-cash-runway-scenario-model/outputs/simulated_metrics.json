@@ -1,0 +1,21 @@
+{
+  "Base": {
+    "runway_months": ">18",
+    "cash_m12": 11912829,
+    "cash_m18": 5373820,
+    "rev_m12": 945920
+  },
+  "Upside": {
+    "runway_months": ">18",
+    "cash_m12": 15766768,
+    "cash_m18": 15638178,
+    "rev_m12": 1469349
+  },
+  "Downside": {
+    "runway_months": 16,
+    "cash_m12": 7404989,
+    "cash_m18": -3874135,
+    "rev_m12": 598820
+  },
+  "burn_cut_10_cash_m18": 9164355
+}

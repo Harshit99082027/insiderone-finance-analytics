@@ -1,0 +1,73 @@
+month,tool,charged,receipt,matched
+1,Cloud hosting,183919,183919,True
+2,Cloud hosting,184068,184068,True
+3,Cloud hosting,190445,190445,True
+4,Cloud hosting,184124,184124,True
+5,Cloud hosting,186095,186095,True
+6,Cloud hosting,178500,178500,True
+1,AI processing API,146906,146906,True
+2,AI processing API,144453,144453,True
+3,AI processing API,141826,141826,True
+4,AI processing API,141050,141050,True
+5,AI processing API,143655,143655,True
+6,AI processing API,145344,145344,True
+1,Email delivery,39325,39325,True
+2,Email delivery,38629,38629,True
+3,Email delivery,38051,38051,True
+4,Email delivery,38752,38752,True
+5,Email delivery,38595,38595,True
+6,Email delivery,38054,38054,True
+1,Analytics,24360,24360,True
+2,Analytics,24351,24351,True
+3,Analytics,23968,23968,True
+4,Analytics,23751,23751,True
+5,Analytics,24306,24306,True
+6,Analytics,23513,23513,True
+1,Design tools,17562,0,False
+2,Design tools,18112,18112,True
+3,Design tools,18219,18219,True
+4,Design tools,18110,18110,True
+5,Design tools,18149,18149,True
+6,Design tools,17257,17257,True
+1,CRM,21248,0,False
+2,CRM,21620,21620,True
+3,CRM,21356,21356,True
+4,CRM,21342,21342,True
+5,CRM,21098,21098,True
+6,CRM,21114,21114,True
+1,Video calls,8973,8973,True
+2,Video calls,9069,9069,True
+3,Video calls,8809,8809,True
+4,Video calls,9267,9267,True
+5,Video calls,8852,8852,True
+6,Video calls,9152,9152,True
+1,Code hosting,12319,12319,True
+2,Code hosting,12202,0,False
+3,Code hosting,12559,12559,True
+4,Code hosting,11519,11519,True
+5,Code hosting,11890,0,False
+6,Code hosting,12314,12314,True
+1,Support desk,15599,15599,True
+2,Support desk,15746,15746,True
+3,Support desk,16168,16168,True
+4,Support desk,15548,15548,True
+5,Support desk,16017,16017,True
+6,Support desk,16147,0,False
+1,Unused legacy tool,14540,0,False
+2,Unused legacy tool,14566,0,False
+3,Unused legacy tool,14296,14296,True
+4,Unused legacy tool,14557,14557,True
+5,Unused legacy tool,14386,14386,True
+6,Unused legacy tool,14423,0,False
+1,Duplicate seat bundle,9963,9963,True
+2,Duplicate seat bundle,9546,9546,True
+3,Duplicate seat bundle,9343,0,False
+4,Duplicate seat bundle,9947,9947,True
+5,Duplicate seat bundle,9839,9839,True
+6,Duplicate seat bundle,10060,0,False
+1,Old monitoring,11028,11028,True
+2,Old monitoring,11178,11178,True
+3,Old monitoring,11221,11221,True
+4,Old monitoring,11067,11067,True
+5,Old monitoring,11001,11001,True
+6,Old monitoring,11380,11380,True

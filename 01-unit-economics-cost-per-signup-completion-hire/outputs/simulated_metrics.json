@@ -1,0 +1,15 @@
+{
+  "signups": 230867,
+  "completions": 83137,
+  "hires": 7346,
+  "spend": 12373986,
+  "cps": 53.6,
+  "cpc": 148.84,
+  "cph": 1684,
+  "paid_cph": 5675,
+  "ref_cph": 953,
+  "ai_share": 7.4,
+  "cloud_share": 11.5,
+  "scenario_extra_hires": 915,
+  "scenario_hire_uplift_pct": 12.5
+}
